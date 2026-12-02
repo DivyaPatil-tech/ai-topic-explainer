@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Topic Explainer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">✨</span>
+                <span>AI Topic Explainer</span>
+            </div>
+
+            <p class="subtitle">
+                Understand any topic with AI-powered explanations.
+            </p>
+        </header>
+
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Input Section -->
+            <section class="input-card">
+
+                <label for="topicInput">
+                    What would you like to understand?
+                </label>
+
+                <div class="input-area">
+                    <input
+                        type="text"
+                        id="topicInput"
+                        placeholder="Enter a topic you want to understand..."
+                        autocomplete="off"
+                    >
+
+                    <button id="generateBtn">
+                        ✨ Generate Explanation
+                    </button>
+                </div>
+
+                <p class="examples">
+                    Try:
+                    <span>Machine Learning</span>,
+                    <span>Generative AI</span>,
+                    <span>Photosynthesis</span>,
+                    <span>Blockchain</span>
+                </p>
+
+            </section>
+
+
+            <!-- Loading Section -->
+            <section id="loadingSection" class="loading-section hidden">
+
+                <div class="loader"></div>
+
+                <p>
+                    ✨ Generating your explanation
+                    <span class="dots"></span>
+                </p>
+
+            </section>
+
+
+            <!-- Empty State -->
+            <section id="emptyState" class="empty-state">
+
+                <div class="empty-icon">✨</div>
+
+                <h2>What would you like to understand?</h2>
+
+                <p>
+                    Enter any topic and let AI explain it in a simple
+                    and easy-to-understand way.
+                </p>
+
+            </section>
+
+
+            <!-- Answer Section -->
+            <section id="answerSection" class="answer-section hidden">
+
+                <div class="answer-header">
+
+                    <div>
+                        <p class="answer-label">AI Explanation</p>
+
+                        <h2 id="answerTopic"></h2>
+                    </div>
+
+                    <button id="downloadBtn">
+                        ↓ Download Answer
+                    </button>
+
+                </div>
+
+                <div id="answerContent" class="answer-content"></div>
+
+            </section>
+
+
+            <!-- Error Message -->
+            <div id="errorMessage" class="error-message hidden"></div>
+
+        </main>
+
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Powered by AI • Simple explanations for everyone</p>
+        </footer>
+
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    
+    <script src="script.js"></script>
+
+</body>
+
+</html>
