@@ -27,7 +27,7 @@ The application combines a JavaScript frontend, FastAPI backend, and Google Gemi
 
 🖥️ Application Screenshot
 
-![AI Topic Explainer Frontend] (screenshots/home.png)
+![AI Topic Explainer Frontend](https://github.com/DivyaPatil-tech/ai-topic-explainer/blob/main/screenshots/home.png)
 
 ---
 
