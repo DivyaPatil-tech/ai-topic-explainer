@@ -55,7 +55,7 @@ Development Tools
 ---
 
 🏗️ Project Architecture
-
+```text
 User
   │
   ▼
@@ -80,7 +80,7 @@ Download as PDF
 ---
 
 📂 Project Structure
-
+```text
 topic_explainer/
 │
 ├── backend/
